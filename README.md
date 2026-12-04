@@ -16,9 +16,9 @@ I build responsive web experiences and small apps for Mac, Windows, iPhone and A
       Runs your Atomberg fan from your Mac, PC or phone over local Wi-Fi. No account, no cloud.<br>
       <sub>Mac with Apple silicon (macOS 14+) · Windows 10 and 11 · Android 8+ · iPhone from source</sub>
       <p>
-        <a href="https://github.com/mohan-codebase/atom-home/releases/latest/download/Atom-Control-Mac.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mac-dark.png"><img src="assets/buttons/mac.png" width="74" height="32" align="absmiddle" alt="Download Atom Control for Mac"></picture></a>
-        <a href="https://github.com/mohan-codebase/atom-home/releases/latest/download/Atom-Control-Windows-x64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/windows-dark.png"><img src="assets/buttons/windows.png" width="108" height="32" align="absmiddle" alt="Download Atom Control for Windows"></picture></a>
-        <a href="https://github.com/mohan-codebase/atom-home/releases/latest/download/Atom-Control-Android.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/android-dark.png"><img src="assets/buttons/android.png" width="100" height="32" align="absmiddle" alt="Download Atom Control for Android"></picture></a>
+        <a href="https://github.com/mohan-codebase/atom-home/releases/latest/download/Atom-Control-Mac.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mac-dark.png"><img src="assets/buttons/mac.png" width="73" height="32" align="absmiddle" alt="Download Atom Control for Mac"></picture></a>
+        <a href="https://github.com/mohan-codebase/atom-home/releases/latest/download/Atom-Control-Windows-x64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/windows-dark.png"><img src="assets/buttons/windows.png" width="104" height="32" align="absmiddle" alt="Download Atom Control for Windows"></picture></a>
+        <a href="https://github.com/mohan-codebase/atom-home/releases/latest/download/Atom-Control-Android.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/android-dark.png"><img src="assets/buttons/android.png" width="95" height="32" align="absmiddle" alt="Download Atom Control for Android"></picture></a>
         &nbsp;<a href="https://github.com/mohan-codebase/atom-home">Source</a>
       </p>
     </td>
@@ -30,7 +30,7 @@ I build responsive web experiences and small apps for Mac, Windows, iPhone and A
       Brings CPU, memory, storage, network and battery stats into the menu bar.<br>
       <sub>macOS 13+ · Apple silicon and Intel</sub>
       <p>
-        <a href="https://github.com/mohan-codebase/sense/releases/latest/download/Sense.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mac-dark.png"><img src="assets/buttons/mac.png" width="74" height="32" align="absmiddle" alt="Download Sense for Mac"></picture></a>
+        <a href="https://github.com/mohan-codebase/sense/releases/latest/download/Sense.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mac-dark.png"><img src="assets/buttons/mac.png" width="73" height="32" align="absmiddle" alt="Download Sense for Mac"></picture></a>
         &nbsp;<a href="https://github.com/mohan-codebase/sense">Source &amp; demos</a>
       </p>
     </td>
@@ -42,7 +42,7 @@ I build responsive web experiences and small apps for Mac, Windows, iPhone and A
       Snaps windows into place with edge gestures, a menu-bar picker and custom layouts.<br>
       <sub>macOS 13+ · Apple silicon and Intel</sub>
       <p>
-        <a href="https://github.com/mohan-codebase/glint/releases/latest/download/Glint.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mac-dark.png"><img src="assets/buttons/mac.png" width="74" height="32" align="absmiddle" alt="Download Glint for Mac"></picture></a>
+        <a href="https://github.com/mohan-codebase/glint/releases/latest/download/Glint.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mac-dark.png"><img src="assets/buttons/mac.png" width="73" height="32" align="absmiddle" alt="Download Glint for Mac"></picture></a>
         &nbsp;<a href="https://github.com/mohan-codebase/glint">Source &amp; demo</a>
       </p>
     </td>
