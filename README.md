@@ -1,5 +1,5 @@
 <h1>
-  <img src="assets/profile-cover.png" alt="Mohan, UI designer and full-stack developer based in Chennai, India" width="1280">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-cover-dark.png"><img src="assets/profile-cover.png" alt="Mohan, UI designer and full-stack developer based in Chennai, India" width="1280"></picture>
 </h1>
 
 I build responsive web experiences and small apps for Mac, Windows, iPhone and Android. On the web, I work with React, Next.js and JavaScript. I use Claude Code and Codex to help build, debug and ship projects.
