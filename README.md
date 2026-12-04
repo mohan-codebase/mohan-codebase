@@ -10,7 +10,7 @@ I build responsive web experiences and small apps for Mac, Windows, iPhone and A
 
 <table>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/mohan-codebase/atom-home"><img src="assets/apps/atom-control.png" width="72" height="72" alt="Atom Control app icon"></a></td>
+    <td width="80" align="center" valign="top"><a href="https://github.com/mohan-codebase/atom-home"><img src="assets/icons/atom-control.png" width="56" height="56" alt="Atom Control app icon"></a></td>
     <td valign="top">
       <b><a href="https://github.com/mohan-codebase/atom-home">Atom Control</a></b><br>
       Runs your Atomberg fan from your Mac, PC or phone over local Wi-Fi. No account, no cloud.<br>
@@ -24,7 +24,7 @@ I build responsive web experiences and small apps for Mac, Windows, iPhone and A
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/mohan-codebase/sense"><img src="assets/apps/sense.png" width="72" height="72" alt="Sense app icon"></a></td>
+    <td width="80" align="center" valign="top"><a href="https://github.com/mohan-codebase/sense"><img src="assets/icons/sense.png" width="56" height="56" alt="Sense app icon"></a></td>
     <td valign="top">
       <b><a href="https://github.com/mohan-codebase/sense">Sense</a></b><br>
       Brings CPU, memory, storage, network and battery stats into the menu bar.<br>
@@ -36,7 +36,7 @@ I build responsive web experiences and small apps for Mac, Windows, iPhone and A
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top"><a href="https://github.com/mohan-codebase/glint"><img src="assets/apps/glint.png" width="72" height="72" alt="Glint app icon"></a></td>
+    <td width="80" align="center" valign="top"><a href="https://github.com/mohan-codebase/glint"><img src="assets/icons/glint.png" width="56" height="56" alt="Glint app icon"></a></td>
     <td valign="top">
       <b><a href="https://github.com/mohan-codebase/glint">Glint</a></b><br>
       Snaps windows into place with edge gestures, a menu-bar picker and custom layouts.<br>
